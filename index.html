@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Отправка сообщений</title>
+</head>
+<body>
+
+<h2>Написать сообщение</h2>
+
+<input type="text" id="msg" placeholder="Введите текст">
+<button onclick="send()">Отправить</button>
+
+<script>
+function send() {
+  fetch(https://discord.com/api/webhooks/928248843831771166/IusPLJkvqRfjknMADm3PoMu2_DquGTGYCq8LeNQR1y8jrj6wcC8mudlkzeYn6OlARAvO, {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({
+      content: document.getElementById("msg").value
+    })
+  });
+}
+</script>
+
+</body>
+</html>
